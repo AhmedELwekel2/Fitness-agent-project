@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+
+# Data files
+data/*.csv
+data/*.tsv
+!data/.gitkeep
+
+# Embeddings
+data/embeddings/*.pt
+!data/embeddings/.gitkeep
+
+# FAISS indices
+data/faiss_indices/*.index
+!data/faiss_indices/.gitkeep
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Test files
+test_*.py
+tests/__pycache__/
+
+# Temporary files
+*.tmp
+tmp/
